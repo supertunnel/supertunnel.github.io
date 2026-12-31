@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 716" width="1280" height="716" role="img" aria-labelledby="rf-title-zh rf-desc-zh">
+  <title id="rf-title-zh">ITEM 课题组研究方向总览</title>
+  <desc id="rf-desc-zh">面向跨海与高原极端条件隧道工程，涵盖施工期地层力学响应、失稳与安全控制，运营期极端荷载与复杂地质结构损伤及修复，以及隧道智能建造智慧感知预警与智能设备研发。</desc>
+  <defs>
+    <linearGradient id="hdr-grad-zh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#132638"/>
+      <stop offset="65%" stop-color="#1D354C"/>
+      <stop offset="100%" stop-color="#284B6B"/>
+    </linearGradient>
+    <linearGradient id="teal-bar-zh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <filter id="card-shadow-zh" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1D354C" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .f-zh { font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Inter", sans-serif; }
+      .kicker { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+      .h-main { font-size: 23px; font-weight: 700; fill: #FFFFFF; }
+      .h-sub { font-size: 13.5px; font-weight: 400; fill: #CBD5E1; }
+      .stage-txt { font-size: 13px; font-weight: 700; letter-spacing: 0.6px; }
+      .p-num { font-size: 13px; font-weight: 700; letter-spacing: 0.6px; }
+      .p-title { font-size: 18px; font-weight: 700; fill: #1D354C; }
+      .p-sub { font-size: 13px; font-weight: 600; fill: #0F766E; }
+      .b-txt { font-size: 13.5px; fill: #334155; }
+      .tag-txt { font-size: 12px; font-weight: 600; fill: #1D354C; }
+      .base-title { font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+      .base-sub { font-size: 12px; fill: #CBD5E1; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="716" rx="18" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="1278" height="714" rx="17" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Vision Banner -->
+  <rect x="36" y="28" width="1208" height="102" rx="16" fill="url(#hdr-grad-zh)"/>
+  <rect x="36" y="28" width="7" height="102" rx="3.5" fill="url(#teal-bar-zh)"/>
+  <text x="64" y="56" class="f-zh kicker" fill="#2DD4BF">隧道智能建造与工程建模（ITEM）课题组 · 研究方向</text>
+  <text x="64" y="88" class="f-zh h-main">跨海和高原极端条件隧道防灾减灾与智能建造</text>
+  <text x="64" y="114" class="f-zh h-sub">依托广州大学土木工程学科，融合多尺度数值建模、缩尺模型试验、现场实测与人工智能及自主装备技术</text>
+
+  <!-- Lifecycle Ribbon -->
+  <g transform="translate(36, 150)">
+    <rect x="0" y="0" width="384" height="32" rx="16" fill="#E6F4F1"/>
+    <text x="192" y="21" text-anchor="middle" class="f-zh stage-txt" fill="#0F766E">01 · 施工期</text>
+
+    <path d="M393 16 L405 16 M401 12 L406 16 L401 20" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="412" y="0" width="384" height="32" rx="16" fill="#E8EFF5"/>
+    <text x="604" y="21" text-anchor="middle" class="f-zh stage-txt" fill="#1D354C">02 · 运营期</text>
+
+    <path d="M805 16 L817 16 M813 12 L818 16 L813 20" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="824" y="0" width="384" height="32" rx="16" fill="#E6F4F1"/>
+    <text x="1016" y="21" text-anchor="middle" class="f-zh stage-txt" fill="#0F766E">03 · 隧道智能建造</text>
+  </g>
+
+  <!-- Direction 01 Card -->
+  <g transform="translate(36, 200)" filter="url(#card-shadow-zh)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#1D354C"/>
+    <rect x="26" y="22" width="76" height="26" rx="13" fill="#EEF3F7"/>
+    <text x="64" y="39" text-anchor="middle" class="f-zh p-num" fill="#1D354C">方向一</text>
+
+    <text x="26" y="76" class="f-zh p-title">地层力学响应、</text>
+    <text x="26" y="102" class="f-zh p-title">失稳与安全控制</text>
+    <text x="26" y="128" class="f-zh p-sub">施工扰动机理、隧道注浆控制与低碳注浆材料</text>
+
+    <line x1="26" y1="146" x2="358" y2="146" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="171" r="3.5" fill="#0D9488"/>
+    <text x="48" y="176" class="f-zh b-txt">跨海、高原及复杂地层</text>
+    <text x="48" y="196" class="f-zh b-txt">力学响应与开挖面失稳机理</text>
+
+    <circle cx="34" cy="224" r="3.5" fill="#0D9488"/>
+    <text x="48" y="229" class="f-zh b-txt">多相耦合注浆机理（CFD-DEM / 缩尺试验）</text>
+    <text x="48" y="249" class="f-zh b-txt">及近接施工微扰动安全控制</text>
+
+    <circle cx="34" cy="277" r="3.5" fill="#0D9488"/>
+    <text x="48" y="282" class="f-zh b-txt">面向隧道工程的低碳功能注浆与加固修复材料</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="104" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="52" y="18" text-anchor="middle" class="f-zh tag-txt">地层力学响应</text>
+      <rect x="114" y="0" width="104" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="166" y="18" text-anchor="middle" class="f-zh tag-txt">隧道注浆控制</text>
+      <rect x="228" y="0" width="104" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="280" y="18" text-anchor="middle" class="f-zh tag-txt" fill="#0F766E">低碳注浆材料</text>
+    </g>
+  </g>
+
+  <!-- Direction 02 Card -->
+  <g transform="translate(448, 200)" filter="url(#card-shadow-zh)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#2A5276"/>
+    <rect x="26" y="22" width="76" height="26" rx="13" fill="#EEF3F7"/>
+    <text x="64" y="39" text-anchor="middle" class="f-zh p-num" fill="#2A5276">方向二</text>
+
+    <text x="26" y="76" class="f-zh p-title">极端荷载与复杂地质</text>
+    <text x="26" y="102" class="f-zh p-title">结构损伤及修复</text>
+    <text x="26" y="128" class="f-zh p-sub">内爆试验、抗震耦合分析、动力灾变与修复</text>
+
+    <line x1="26" y1="146" x2="358" y2="146" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="171" r="3.5" fill="#0D9488"/>
+    <text x="48" y="176" class="f-zh b-txt">考虑地层约束的隧道衬砌内爆试验</text>
+    <text x="48" y="196" class="f-zh b-txt">与结构渐进破坏机理</text>
+
+    <circle cx="34" cy="224" r="3.5" fill="#0D9488"/>
+    <text x="48" y="229" class="f-zh b-txt">海水—海床—结构抗震耦合分析（WSSI）</text>
+    <text x="48" y="249" class="f-zh b-txt">及极端地质条件下结构动力灾变与修复</text>
+
+    <circle cx="34" cy="277" r="3.5" fill="#0D9488"/>
+    <text x="48" y="282" class="f-zh b-txt">高水压渗流侵蚀、接头腐蚀劣化与注浆修复</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="104" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="52" y="18" text-anchor="middle" class="f-zh tag-txt">内爆模型试验</text>
+      <rect x="114" y="0" width="104" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="166" y="18" text-anchor="middle" class="f-zh tag-txt">抗震耦合分析</text>
+      <rect x="228" y="0" width="104" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="280" y="18" text-anchor="middle" class="f-zh tag-txt" fill="#0F766E">动力灾变与修复</text>
+    </g>
+  </g>
+
+  <!-- Direction 03 Card -->
+  <g transform="translate(860, 200)" filter="url(#card-shadow-zh)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#0D9488"/>
+    <rect x="26" y="22" width="76" height="26" rx="13" fill="#E6F4F1"/>
+    <text x="64" y="39" text-anchor="middle" class="f-zh p-num" fill="#0F766E">方向三</text>
+
+    <text x="26" y="76" class="f-zh p-title">智慧感知预警与</text>
+    <text x="26" y="102" class="f-zh p-title">智能设备研发</text>
+    <text x="26" y="128" class="f-zh p-sub">定位避障、障碍物识别与盾构施工智能预测</text>
+
+    <line x1="26" y1="146" x2="358" y2="146" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="171" r="3.5" fill="#0D9488"/>
+    <text x="48" y="176" class="f-zh b-txt">施工与检监测装备无 GNSS 定位（SLAM）</text>
+    <text x="48" y="196" class="f-zh b-txt">与净空约束自主避障算法（湿喷台车实测）</text>
+
+    <circle cx="34" cy="224" r="3.5" fill="#0D9488"/>
+    <text x="48" y="229" class="f-zh b-txt">弱光、高粉尘等退化视觉环境</text>
+    <text x="48" y="249" class="f-zh b-txt">轻量化障碍物实时识别算法</text>
+
+    <circle cx="34" cy="277" r="3.5" fill="#0D9488"/>
+    <text x="48" y="282" class="f-zh b-txt">盾构施工环境扰动与掘进参数智能预测方法</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="108" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="54" y="18" text-anchor="middle" class="f-zh tag-txt" fill="#0F766E">无GNSS定位避障</text>
+      <rect x="118" y="0" width="96" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="166" y="18" text-anchor="middle" class="f-zh tag-txt">障碍物识别</text>
+      <rect x="224" y="0" width="108" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="278" y="18" text-anchor="middle" class="f-zh tag-txt">盾构智能预测</text>
+    </g>
+  </g>
+
+  <!-- Vertical Connectors to Shared Methodology -->
+  <g stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4" opacity="0.65">
+    <line x1="228" y1="544" x2="228" y2="576"/>
+    <line x1="640" y1="544" x2="640" y2="576"/>
+    <line x1="1052" y1="544" x2="1052" y2="576"/>
+  </g>
+  <circle cx="228" cy="576" r="4.5" fill="#0D9488"/>
+  <circle cx="640" cy="576" r="4.5" fill="#0D9488"/>
+  <circle cx="1052" cy="576" r="4.5" fill="#0D9488"/>
+
+  <!-- Shared Methodological Foundation -->
+  <g transform="translate(36, 578)">
+    <rect width="1208" height="112" rx="16" fill="#1D354C"/>
+    <text x="28" y="29" class="f-zh kicker" fill="#2DD4BF">主要研究方法</text>
+
+    <g transform="translate(28, 43)">
+      <rect x="0" y="0" width="368" height="54" rx="10" fill="#254563"/>
+      <text x="18" y="23" class="f-zh base-title">多尺度物理建模与现场实测</text>
+      <text x="18" y="43" class="f-zh base-sub">FEM · DEM · CFD-DEM 耦合 · CEL · 隧道现场实测</text>
+
+      <rect x="392" y="0" width="368" height="54" rx="10" fill="#254563"/>
+      <text x="410" y="23" class="f-zh base-title">模型试验与数值仿真</text>
+      <text x="410" y="43" class="f-zh base-sub">1g 缩尺模型试验 · 精细化数值仿真 · 现场实机测试</text>
+
+      <rect x="784" y="0" width="368" height="54" rx="10" fill="#0F5B5E"/>
+      <text x="802" y="23" class="f-zh base-title">物理引导人工智能与现场机器人</text>
+      <text x="802" y="43" class="f-zh base-sub">可解释集成学习 · 退化视觉感知 · V-SLAM · 自主避障</text>
+    </g>
+  </g>
+</svg>

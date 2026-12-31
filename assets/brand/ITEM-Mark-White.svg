@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 128 128" width="128" height="128" role="img" aria-label="ITEM Research Group Emblem">
+  <g fill="#FFFFFF">
+    <g stroke="#FFFFFF" fill="none">
+      <path d="M21.51 93.46A51 51 0 0 1 9.07 62.67 M9.07 57.33A51 51 0 0 1 33.73 16.28 M38.45 13.78A51 51 0 0 1 81.55 13.78 M86.27 16.28A51 51 0 0 1 110.93 57.33 M110.93 62.67A51 51 0 0 1 98.49 93.46" stroke-width="14"/>
+      <path stroke="#FFFFFF" d="M24 62H37L48 42L60 66L72 42L83 62H96" stroke-width="8.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M27 111L46 76H54L45 111Z M93 111L74 76H66L75 111Z"/>
+  </g>
+</svg>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 716" width="1280" height="716" role="img" aria-labelledby="rf-title rf-desc">
+  <title id="rf-title">ITEM Research Group — Research Overview</title>
+  <desc id="rf-desc">Full-lifecycle tunnel research framework spanning Construction Stage (Ground Mechanical Response, Instability &amp; Control), Operation Stage (Extreme Loading, Adverse Geology &amp; Repair), and Intelligent Tunneling (Smart Sensing, Early Warning &amp; Intelligent Equipment), supported by Multiscale Physical Modeling &amp; Field Monitoring, Model Testing &amp; Numerical Simulation, and Physics-Informed AI &amp; Field Robotics.</desc>
+  <defs>
+    <linearGradient id="hdr-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#132638"/>
+      <stop offset="65%" stop-color="#1D354C"/>
+      <stop offset="100%" stop-color="#284B6B"/>
+    </linearGradient>
+    <linearGradient id="teal-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1D354C" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .f-sans { font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+      .kicker { font-size: 12.5px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+      .h-main { font-size: 22.5px; font-weight: 700; fill: #FFFFFF; }
+      .h-sub { font-size: 13.5px; font-weight: 400; fill: #CBD5E1; }
+      .stage-txt { font-size: 12.5px; font-weight: 700; letter-spacing: 0.8px; }
+      .p-num { font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+      .p-title { font-size: 17.5px; font-weight: 700; fill: #1D354C; }
+      .p-sub { font-size: 12.5px; font-weight: 600; fill: #0F766E; }
+      .b-txt { font-size: 12.6px; fill: #334155; }
+      .tag-txt { font-size: 11.5px; font-weight: 600; fill: #1D354C; }
+      .base-title { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+      .base-sub { font-size: 11px; fill: #CBD5E1; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="716" rx="18" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="1278" height="714" rx="17" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Vision Banner -->
+  <rect x="36" y="28" width="1208" height="102" rx="16" fill="url(#hdr-grad)"/>
+  <rect x="36" y="28" width="7" height="102" rx="3.5" fill="url(#teal-bar)"/>
+  <text x="64" y="56" class="f-sans kicker" fill="#2DD4BF">ITEM RESEARCH GROUP · CROSS-SEA &amp; HIGH-ALTITUDE TUNNELING</text>
+  <text x="64" y="88" class="f-sans h-main">Tunnel Disaster Prevention, Mitigation &amp; Intelligent Construction</text>
+  <text x="64" y="114" class="f-sans h-sub">Civil Engineering at Guangzhou University · Integrating multiscale modeling, model testing, field monitoring &amp; AI robotics</text>
+
+  <!-- Lifecycle Ribbon -->
+  <g transform="translate(36, 150)">
+    <rect x="0" y="0" width="384" height="32" rx="16" fill="#E6F4F1"/>
+    <text x="192" y="20" text-anchor="middle" class="f-sans stage-txt" fill="#0F766E">01 · CONSTRUCTION STAGE</text>
+
+    <path d="M393 16 L405 16 M401 12 L406 16 L401 20" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="412" y="0" width="384" height="32" rx="16" fill="#E8EFF5"/>
+    <text x="604" y="20" text-anchor="middle" class="f-sans stage-txt" fill="#1D354C">02 · OPERATION STAGE</text>
+
+    <path d="M805 16 L817 16 M813 12 L818 16 L813 20" stroke="#94A3B8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="824" y="0" width="384" height="32" rx="16" fill="#E6F4F1"/>
+    <text x="1016" y="20" text-anchor="middle" class="f-sans stage-txt" fill="#0F766E">03 · INTELLIGENT TUNNELING</text>
+  </g>
+
+  <!-- Area 01 Card -->
+  <g transform="translate(36, 200)" filter="url(#card-shadow)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#1D354C"/>
+    <rect x="26" y="22" width="84" height="26" rx="13" fill="#EEF3F7"/>
+    <text x="68" y="39" text-anchor="middle" class="f-sans p-num" fill="#1D354C">AREA 01</text>
+
+    <text x="26" y="75" class="f-sans p-title">Ground Mechanical Response,</text>
+    <text x="26" y="100" class="f-sans p-title">Instability &amp; Safety Control</text>
+    <text x="26" y="126" class="f-sans p-sub">Disturbance, Grouting Control &amp; Low-Carbon Grouts</text>
+
+    <line x1="26" y1="144" x2="358" y2="144" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="170" r="3.5" fill="#0D9488"/>
+    <text x="48" y="174" class="f-sans b-txt">Mechanical response &amp; face instability</text>
+    <text x="48" y="193" class="f-sans b-txt">mechanics in cross-sea &amp; complex strata</text>
+
+    <circle cx="34" cy="222" r="3.5" fill="#0D9488"/>
+    <text x="48" y="226" class="f-sans b-txt">Multiphase grouting (CFD-DEM &amp; 1g tests) &amp;</text>
+    <text x="48" y="245" class="f-sans b-txt">micro-disturbance control in adjacent works</text>
+
+    <circle cx="34" cy="274" r="3.5" fill="#0D9488"/>
+    <text x="48" y="278" class="f-sans b-txt">Low-carbon functional grouts for tunnels</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="106" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="53" y="18" text-anchor="middle" class="f-sans tag-txt">Ground Response</text>
+      <rect x="114" y="0" width="104" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="166" y="18" text-anchor="middle" class="f-sans tag-txt">Grouting Control</text>
+      <rect x="226" y="0" width="106" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="279" y="18" text-anchor="middle" class="f-sans tag-txt" fill="#0F766E">Low-Carbon Grout</text>
+    </g>
+  </g>
+
+  <!-- Area 02 Card -->
+  <g transform="translate(448, 200)" filter="url(#card-shadow)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#2A5276"/>
+    <rect x="26" y="22" width="84" height="26" rx="13" fill="#EEF3F7"/>
+    <text x="68" y="39" text-anchor="middle" class="f-sans p-num" fill="#2A5276">AREA 02</text>
+
+    <text x="26" y="75" class="f-sans p-title">Extreme Loading, Adverse</text>
+    <text x="26" y="100" class="f-sans p-title">Geology &amp; Repair</text>
+    <text x="26" y="126" class="f-sans p-sub">Blast Tests, Seismic Coupling &amp; Dynamic Failure</text>
+
+    <line x1="26" y1="144" x2="358" y2="144" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="170" r="3.5" fill="#0D9488"/>
+    <text x="48" y="174" class="f-sans b-txt">Internal blast model tests &amp; progressive</text>
+    <text x="48" y="193" class="f-sans b-txt">lining damage under stratum confinement</text>
+
+    <circle cx="34" cy="222" r="3.5" fill="#0D9488"/>
+    <text x="48" y="226" class="f-sans b-txt">Seismic coupled analysis (WSSI) &amp; dynamic</text>
+    <text x="48" y="245" class="f-sans b-txt">catastrophe and repair in extreme geology</text>
+
+    <circle cx="34" cy="274" r="3.5" fill="#0D9488"/>
+    <text x="48" y="278" class="f-sans b-txt">Seepage erosion, joint corrosion &amp; repair</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="102" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="51" y="18" text-anchor="middle" class="f-sans tag-txt">Internal Blast</text>
+      <rect x="110" y="0" width="110" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="165" y="18" text-anchor="middle" class="f-sans tag-txt">Seismic Coupling</text>
+      <rect x="228" y="0" width="104" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="280" y="18" text-anchor="middle" class="f-sans tag-txt" fill="#0F766E">Dynamic Repair</text>
+    </g>
+  </g>
+
+  <!-- Area 03 Card -->
+  <g transform="translate(860, 200)" filter="url(#card-shadow)">
+    <rect width="384" height="344" rx="16" fill="#FFFFFF" stroke="#DCE4EC" stroke-width="1.2"/>
+    <rect width="384" height="6" rx="3" fill="#0D9488"/>
+    <rect x="26" y="22" width="84" height="26" rx="13" fill="#E6F4F1"/>
+    <text x="68" y="39" text-anchor="middle" class="f-sans p-num" fill="#0F766E">AREA 03</text>
+
+    <text x="26" y="75" class="f-sans p-title">Smart Sensing, Early Warning</text>
+    <text x="26" y="100" class="f-sans p-title">&amp; Intelligent Equipment</text>
+    <text x="26" y="126" class="f-sans p-sub">SLAM Avoidance, Recognition &amp; Smart Prediction</text>
+
+    <line x1="26" y1="144" x2="358" y2="144" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <circle cx="34" cy="170" r="3.5" fill="#0D9488"/>
+    <text x="48" y="174" class="f-sans b-txt">GNSS-denied SLAM localization &amp; avoidance</text>
+    <text x="48" y="193" class="f-sans b-txt">for construction &amp; inspection equipment</text>
+
+    <circle cx="34" cy="222" r="3.5" fill="#0D9488"/>
+    <text x="48" y="226" class="f-sans b-txt">Lightweight obstacle recognition in low-light,</text>
+    <text x="48" y="245" class="f-sans b-txt">dusty, and visually degraded tunnel scenes</text>
+
+    <circle cx="34" cy="274" r="3.5" fill="#0D9488"/>
+    <text x="48" y="278" class="f-sans b-txt">Smart prediction of shield disturbance &amp; TBM</text>
+
+    <g transform="translate(26, 300)">
+      <rect x="0" y="0" width="102" height="28" rx="7" fill="#E6F4F1"/>
+      <text x="51" y="18" text-anchor="middle" class="f-sans tag-txt" fill="#0F766E">SLAM &amp; Avoid</text>
+      <rect x="110" y="0" width="112" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="166" y="18" text-anchor="middle" class="f-sans tag-txt">Obstacle Detect</text>
+      <rect x="230" y="0" width="102" height="28" rx="7" fill="#F1F5F9"/>
+      <text x="281" y="18" text-anchor="middle" class="f-sans tag-txt">Smart Predict</text>
+    </g>
+  </g>
+
+  <!-- Vertical Connectors to Shared Methodology -->
+  <g stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4" opacity="0.65">
+    <line x1="228" y1="544" x2="228" y2="576"/>
+    <line x1="640" y1="544" x2="640" y2="576"/>
+    <line x1="1052" y1="544" x2="1052" y2="576"/>
+  </g>
+  <circle cx="228" cy="576" r="4.5" fill="#0D9488"/>
+  <circle cx="640" cy="576" r="4.5" fill="#0D9488"/>
+  <circle cx="1052" cy="576" r="4.5" fill="#0D9488"/>
+
+  <!-- Shared Methodological Foundation -->
+  <g transform="translate(36, 578)">
+    <rect width="1208" height="112" rx="16" fill="#1D354C"/>
+    <text x="28" y="29" class="f-sans kicker" fill="#2DD4BF">RESEARCH METHODOLOGY</text>
+
+    <g transform="translate(28, 43)">
+      <rect x="0" y="0" width="368" height="54" rx="10" fill="#254563"/>
+      <text x="18" y="23" class="f-sans base-title">Multiscale Modeling &amp; Field Monitoring</text>
+      <text x="18" y="43" class="f-sans base-sub">FEM · DEM · Coupled CFD-DEM · CEL · In-Situ Monitoring</text>
+
+      <rect x="392" y="0" width="368" height="54" rx="10" fill="#254563"/>
+      <text x="410" y="23" class="f-sans base-title">Model Testing &amp; Numerical Simulation</text>
+      <text x="410" y="43" class="f-sans base-sub">1g Model Tests · Refined Numerical Simulation · Field Trials</text>
+
+      <rect x="784" y="0" width="368" height="54" rx="10" fill="#0F5B5E"/>
+      <text x="802" y="23" class="f-sans base-title">Physics-Informed AI &amp; Field Robotics</text>
+      <text x="802" y="43" class="f-sans base-sub">Explainable ML · Degraded Vision · V-SLAM · Avoidance</text>
+    </g>
+  </g>
+</svg>
