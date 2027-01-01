@@ -765,7 +765,8 @@ html[lang^="zh"] .news-tag {
   text-transform: none;
 }
 .news-tag[data-tag="team"],
-.news-tag[data-tag="paper"] {
+.news-tag[data-tag="paper"],
+.news-tag[data-tag="grant"] {
   background: var(--teal-50);
   color: var(--teal-700);
 }
@@ -773,6 +774,19 @@ html[lang^="zh"] .news-tag {
 .news-text {
   font-size: 0.94rem;
   color: var(--ink-secondary);
+}
+
+.news-text a {
+  color: var(--teal-700);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(15, 118, 110, 0.35);
+  text-underline-offset: 2px;
+}
+
+.news-text a:hover {
+  color: var(--navy-900);
+  text-decoration-color: currentColor;
 }
 
 /* ---------- Grants List ---------- */
